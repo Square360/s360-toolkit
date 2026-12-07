@@ -77,6 +77,7 @@ class HeaderFieldWidget extends LinkWidget {
     $element['text_group']['subtitle'] = [
       '#title' => t('Subtitle text'),
       '#type' => 'textfield',
+      '#maxlength' => 255,
       '#default_value' => $item->subtitle ?? '',
     ];
 
